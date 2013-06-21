@@ -1,7 +1,7 @@
 == User Interface ==
 
 <gallery>
-Image:Videos_Ordered_By_Title.jpg|Videos Ordered<br>By Title
+<img src="images/Videos_Ordered_By_Title.jpg"> Videos Ordered<br>By Title
 Image:DVD_Order_By_Director.jpg|Video Order<br>By Director
 Image:External_link_to_trailer.jpg|External link to<br>associated trailer
 Image:Item_Display_With_Cover_Preview.jpg|Item Display<br>With Cover Preview
