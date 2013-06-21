@@ -1,19 +1,23 @@
 == User Interface ==
 
-<gallery>
-<img src="images/Videos_Ordered_By_Title.jpg"> Videos Ordered<br>By Title
-Image:DVD_Order_By_Director.jpg|Video Order<br>By Director
+<p>
+<img src="images/Videos_Ordered_By_Title.jpg">
+Videos Ordered<br>By Title
+</p>
+<p>
+<img src="DVD_Order_By_Director.jpg"> 
+Video Order<br>By Director
+</p>
+
 Image:External_link_to_trailer.jpg|External link to<br>associated trailer
 Image:Item_Display_With_Cover_Preview.jpg|Item Display<br>With Cover Preview
 Image:Item_Input_-_Item_Add.jpg|Input New Item
 Image:Item_Input_-_Edit_Item.jpg|Input Edit Item
-</gallery>
 
 == System Admin Tools ==
 
 These are OpenDb 1.0 screenshots.
 
-<gallery>
 Image:System_Site_Plugins.jpg|Site Plugins
 Image:System_Item_Listing_Configuration.jpg|Item Listings<br>Configuration
 Image:System_Configuration.jpg|Configuration
@@ -23,4 +27,3 @@ Image:System_Attribute_Types.jpg|System<br>Attribute Types
 Image:Add_System_Attribute_Type.jpg|Add System<br>Attribute Type
 Image:Edit_System_Attribute_Type.jpg|Edit System<br>Attribute Type
 Image:Edit_System_Attribute_Type_Lookups.jpg|Edit System<br>Attribute Type<br>Lookups
-</gallery>
