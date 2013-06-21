@@ -1,0 +1,26 @@
+=== Needed functions ===
+There are several standard functions that must be included in each export plugin:
+
+* <code>get_file_content_type()</code>
+* <code>get_file_extension()</code>
+* <code>get_display_name()</code>
+* <code>get_plugin_type()</code> - Return 'row' or 'item'
+* Optional: <code>file_header($title)</code>
+* Optional: <code>file_footer()</code>
+* Optional: <code>http_header($filename, $content_type)</code><br>If this method exists, it is assumed that it will provide the required header(...) calls to stream the headers out to the browser. You can also implement a dummy version of this function if you want to dump the whole content as part of the close() method.
+
+
+Depending on the plugin_type, there are extra methods required.
+
+* Row based:
+** <code>item_row($columns)</code>
+** Optional: <code>prompt_header($columns)</code>
+** Optional: <code>data_header($columns)</code>
+** Optional: <code>close()</code>
+
+* Item based:
+** <code>start_item($item_id, $s_item_type, $title)</code>
+** <code>end_item($item_id)</code>
+** <code>start_item_instance($instance_no, $owner_id, $borrow_duration, $s_status_type, $status_comment)</code>
+** <code>end_item_instance()</code>
+** <code>item_attribute($item_id, $s_attribute_type, $order_no, $attribute_val)</code>

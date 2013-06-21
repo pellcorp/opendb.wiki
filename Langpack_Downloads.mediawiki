@@ -1,0 +1,101 @@
+==Language Packs 1.5 ==
+
+<table border=1 cellpadding=10>
+	<tr>
+		<th class="head">Language</th>
+		<th class="head">Opendb Version</th>
+		<th class="head">Notes</th>
+		<th class="head">Author</th>
+		<th class="head">Download</th>
+	</tr>
+<tr>
+                <td rowspan="4" align=center>German</td>
+                <td align=center>1.5.b5</td>
+                <td>&nbsp;</td>
+                <td>[mailto:sirjohn@rocketmail.com SirJohn]</td>
+	        <td>[[Media:German-1.5.b5-iso8859-1-standard.zip|German-1.5.b5-iso8859-1-standard.zip]]</td>
+       </tr>
+       
+</table>
+
+==Language Packs 1.0 ==
+
+If you install a 1.0 language pack into a 1.5 release, quite a few variables will not be overridden with your chosen language.
+
+<table border=1 cellpadding=10>
+	<tr>
+		<th class="head">Language</th>
+		<th class="head">Opendb Version</th>
+		<th class="head">Notes</th>
+		<th class="head">Author</th>
+		<th class="head">Download</th>
+	</tr>
+
+       <tr> 
+                <td align=center>Dutch</td>
+                <td align=center>1.0.5</td>
+                <td>&nbsp;</td>
+                <td>[mailto:bastervrugt-at-gmail.com Bas ter Vrugt]</td>
+                <td>[[Media:Dutch-1.0.5.zip|Dutch-1.0.5.zip]]</td>
+       </tr>
+       
+       <tr> 
+                <td align=center>French</td>
+                <td align=center>1.0.4pl2</td>
+                <td>&nbsp;</td>
+                <td>[mailto:shaddw-at-users.sourceforge.net Marc Powell]<br>[mailto:lchastel-at-users.sourceforge.net Laurent CHASTEL]<br>[mailto:colargol-at-users.sourceforge.net  Jérôme VILLAFRUELA]<br> [mailto:laurentgougeon-at-users.sourceforge.net Laurent Gougeon]</td>
+                <td>[[Media:French-1.0.4pl2a.zip|French-1.0.4pl2a.zip]]</td>
+       </tr>
+
+       
+       <tr>
+                <td rowspan="3" align=center>German</td>
+                <td rowspan="2" align=center>1.0RC8</td>
+                <td>&nbsp;</td>
+                <td>[mailto:b0ernie-at-gmx.net Bernd Schwendinger]</td>
+	        <td>[[Media:German-1.0rc8.zip‎|German-1.0rc8.zip]]</td>
+       </tr>
+       <tr>
+                <td>&nbsp;</td>
+                <td>[mailto:headroom-at-gmx.net Markus Egartner]</td>
+	            <td>[[Media:German-1.0rc8-iso8859-1-formal.zip|German-1.0rc8-iso8859-1-formal.zip]]<br />
+                        [[Media:German-1.0rc8_images.zip|German-1.0rc8_images.zip]]</td>
+       </tr>
+       <tr>
+                <td align=center>1.0.5</td>
+                <td>&nbsp;</td>
+                <td>[mailto:headroom-at-gmx.net Markus Egartner]</td>
+                <td>[[Media:German-1.0.5-iso8859-1-formal.zip|German-1.0.5-iso8859-1-formal.zip]]</td>
+       </tr>
+        <tr>
+                <td align=center>Italian</td>
+                <td align=center>1.0rc8</td>
+                <td>&nbsp;</td>
+                <td>[mailto:shimtun-at-gmx.net Shimtun AlWahidu]<br>Soshen for real translation</td>
+	            <td>[[Media:Real Italian translation|Italian_1.0rc8.zip]]<br>[[Media:ItalianReal-1.0rc8.zip|ItalianReal-1.0rc8.zip]]</td>
+	</tr>
+
+       <tr>
+                <td align=center>Portuguese</td>
+                <td align=center>1.0b3</td>
+                <td>&nbsp;</td>
+                <td>[mailto:xmajox-at-gmail.com Rodrigo Neves]</td>
+	            <td>[[Media:Portuguese-10b3.zip|Portuguese-10b3.zip]]</td>
+	</tr>
+       
+        <tr>
+                <td align=center>Slovak</td>
+                <td align=center>1.0.2</td>
+                <td>&nbsp;</td>
+                <td>[mailto:lubgo-at-tcpip.sk Lubomir Chlebovec]</td>
+	            <td>[[Media:Slovak_1.0.2.zip|Slovak_1.0.2.zip]]</td>
+	</tr>
+
+        <tr>
+                <td align=center>Spanish</td>
+                <td align=center>1.0b2</td>
+                <td>&nbsp;</td>
+                <td>[mailto:muttenroshi-at-gmail-dot-com Mutten Roshi]</td>
+	            <td>[[Media:Spanish_1.0-1.zip|Spanish_1.0-1.zip]]</td>
+	</tr>
+</table>

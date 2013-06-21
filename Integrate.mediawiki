@@ -1,0 +1,160 @@
+This section of the documentation will list and describe methods of including OpenDB into other Applications.
+
+== TikiWiki ==
+
+My first example will be a short plugin I used to display OpenDB new items in TikiWiki. The current plugin requires that a DSN be made to connect to the OpenDB database. The DSN should use a user with no write privileges to the DB to limit exposure. This plugin was writen for TW 1.9. To run, copy and paste code section into a new file and revise ''<nowiki>$imglink = "<img src='http://www.efamilynj.org/opendb/";</nowiki>'' section and replace the url with the one that leads to your OpenDB site.
+
+You must put this file (named: ''wikiplugin_odbnew.php'') into the lib/wiki-plugins directory of your TikiWiki installation. You should also set the owner to the same user as the web-server.
+
+Once you have the file in the directory all that remains is to add the plugin into a page and it will render the last five recently added movies in a table. I suggest using this in the main column and perhaps with some DIV wrappers to control the size. This is a very rudimentary method of linking OpenDB content to TikiWiki.
+
+The next version will make actual calls to the OpenDB code and use the OpenDB code to process the request.
+
+==== ODBNEW TikiWiki Plugin ====
+
+   <?php
+   function wikiplugin_odbnew_help() {
+    return tra("Show newest OpenDB Items").":<br />~np~{ODBNEW(db=>dsnname)}{ODBNEW}~/np~";
+   }
+   
+   function wikiplugin_odbnew($data, $params) {
+    global $tikilib;
+   
+    extract ($params,EXTR_SKIP);
+   
+    if (!isset($db)) {
+      return tra('Missing db param');
+    }
+   
+    $perm_name = 'tiki_p_dsn_' . $db;
+    global $$perm_name;
+   
+    if ($$perm_name != 'y') {
+      return ('');
+    }
+   
+    $ret = '';
+    $sql_oke = true;
+      $dbmsg = '';
+      $data="SELECT 
+         iattr.attribute_val as 'Cover',
+         title as 'Title', 
+         DATE_FORMAT(item_instance.update_on, '%m/%d/%Y') as 'Entered'
+   from item
+   
+       left JOIN item_instance on item.id = item_instance.item_id
+       LEFT JOIN item_attribute iattr ON iattr.item_id = item.id
+           
+   where s_item_type='DVD'
+        AND iattr.s_attribute_type = 'IMAGEURL'
+   
+   ORDER by id DESC limit 5";
+      
+    if ($db == 'local') {
+      $result = $tikilib->query($data,array());
+    } else {
+   
+      $dsnsqlplugin = $tikilib->get_dsn_by_name($db);
+   
+      $parsedsn=$dsnsqlplugin;
+      $dbdriver=strtok($parsedsn, ":");
+      $parsedsn=substr($parsedsn,strlen($dbdriver)+3);
+      $dbuserid=strtok($parsedsn, ":");
+      $parsedsn=substr($parsedsn,strlen($dbuserid)+1);
+      $dbpassword=strtok($parsedsn, "@");
+      $parsedsn=substr($parsedsn,strlen($dbpassword)+1);
+      $dbhost=strtok($parsedsn, "/");
+      $parsedsn=substr($parsedsn,strlen($dbhost)+1);
+      $database = $parsedsn;
+   
+      $dbsqlplugin = &ADONewConnection($dbdriver);
+      if (!$dbsqlplugin) {
+        $dberror = $dbsqlplugin->ErrorMsg();
+        <nowiki>$dbmsg = "<div>$dberror</div>";</nowiki>
+        $sql_oke = false;
+      } else {
+              if (!$dbsqlplugin->NConnect($dbhost, $dbuserid, $dbpassword, $database)) {
+            $dberror = $dbsqlplugin->ErrorMsg();
+            <nowiki>$dbmsg = "<div>$dberror</div>";</nowiki>
+            $sql_oke = false;
+          } else {
+                    $result=$dbsqlplugin->Execute($data); 
+            if (!$result) {
+              $dberror = $dbsqlplugin->ErrorMsg();
+              <nowiki>$dbmsg = "<div>$dberror</div>";</nowiki>
+              $sql_oke = false;
+            }
+          }
+      }
+   
+    }
+   
+    $first = true;
+    $class = 'even';
+    $last_item = array(array());
+    $last_items = array();
+    $imglink = "<img src='http://www.efamilynj.org/opendb/";
+    $date_added = array();
+    
+    while ($sql_oke && $res = $result->fetchRow()) {
+        
+          foreach ($res as $name => $val) {
+            $last_item[$name] = $val;
+          }
+        
+        $last_items[] = $last_item;
+        
+          
+        } //end while Main Loop
+   
+   
+       // Now loop through result array and build display table.
+   
+           <nowiki>$ret = "<table class='normal'><colgroup align='center'>";</nowiki>
+           <nowiki>$ret .= "<col width='120' align='center'><col width='120' align='center'>";</nowiki>
+           <nowiki>$ret .= "<col width='120' align='center'><col width='120' align='center'>";
+           <nowiki>$ret .= "<col width='120' align='center'>";</nowiki></nowiki>
+           <nowiki>$imgrow = "<tr>";</nowiki>
+           <nowiki>$titlerow = "<tr>";</nowiki>
+           <nowiki>$daterow = "<tr>";</nowiki>
+   
+   
+       foreach ($last_items as $item){
+                   
+           foreach ($item as $name => $val){
+               
+               if($name=="Cover"){
+                   If($val != Array())<nowiki>{$imgrow .= "<td align='center'>" . $imglink . $val . </nowiki>
+                     <nowiki>"'></td>";}</nowiki>
+                   }
+                   
+               if($name=="Title" && $val != "Array"){
+                   If($val != Array())<nowiki>{$titlerow .= "<td align='center' class='cbox-data'></nowiki>
+                     <nowiki><div class='cbox-data'>" . $val . "</div></td>";}</nowiki>
+                   }
+               
+               if($name=="Entered" && $val != "Array"){
+                   If($val != Array())<nowiki>{$daterow .= "<td align='center'><div class='cbox-data'>"</nowiki>
+                     <nowiki>. $val . "</div></td>";}</nowiki>
+                   }
+               }
+           } // end Item loop   
+   
+        if ($dbmsg) {
+          $ret .= $dbmsg;
+        }
+       
+        if ($db != 'local') {
+          $dbsqlplugin->Close();
+        }
+   
+           <nowiki>$ret .= $imgrow . "</tr>";</nowiki>
+           <nowiki>$ret .= $titlerow . "</tr>";</nowiki>
+           <nowiki>$ret .= $daterow . "</tr>";   </nowiki> 
+           <nowiki>$ret .= "</table>";</nowiki>
+   
+    return $ret;          
+   
+   } // end function 
+   
+   ?>

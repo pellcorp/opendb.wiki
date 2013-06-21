@@ -1,0 +1,4 @@
+As the project is now hosted on https://github.com/pellcorp/opendb, the following source forge forums are for historical use only.
+
+* [http://sourceforge.net/forum/forum.php?forum_id=115846 Help Forum]
+* [http://sourceforge.net/forum/forum.php?forum_id=115845 Discussion Forum]

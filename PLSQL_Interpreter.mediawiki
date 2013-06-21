@@ -1,0 +1,5 @@
+A PLSQL parser / executor was worked on back in 2003 with the intention of including it into opendb.  It was never completed.  It is made available in the Subversion repository for ease of access if anyone is interested.
+
+http://opendb.svn.sourceforge.net/viewvc/opendb/plsql-interpreter/trunk/
+
+It needs a serious re-engineering effort.

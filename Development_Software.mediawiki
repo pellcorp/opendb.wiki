@@ -1,0 +1,15 @@
+The development team uses the following third party software projects to develop OpenDb.  Most if not all the software is open source and in many cases released GPL.  If you are interested in contributing to OpenDb or just want to try out some great software why not take a look at these projects.
+
+* [http://apache.org Apache Web Server] OpenDb is developed using Apache web server.
+
+* [http://php.net PHP] OpenDb is developed to be PHP 5+ compatible.
+
+* [http://mysql.com MySQL Database Server] OpenDb is developed to be MySQL 4.0+, 4.1.x and 5.x compatible.
+
+* [http://www.apachefriends.org/en/xampp.html XAMMP] A single download and '''very''' easy installation of Apache, PHP, MySQL and phpMyAdmin (amongst others), there are distributions for Linux and Windows, its as simple as extract and start.
+
+* [http://www.phpmyadmin.net/ phpMyAdmin] Web Based MySQL database server admin software - comes included as part of XAMMP, or you can install it separately, invaluable for those pesky exports, backups, sql tweaks, etc.
+
+* [http://www.eclipse.org/pdt/ Eclipse PHP Development Tool] An integrated development environment for PHP development.
+
+* [http://firefox.com Firefox Web Browser] OpenDb is developed primarily for this open source browser, so why not give it a try yourself if you aren't already, IE really does suck big ones!

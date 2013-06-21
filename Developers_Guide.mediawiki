@@ -1,0 +1,29 @@
+__NOTOC__
+== Want to Help? ==
+
+The Opendb project only works if OpenDb users contribute back to the project.  But contributions are not just about writing code! In most cases its about helping out other users in the forums, reporting bugs, suggesting and providing details for new features, making patches, creating / fixing site plugins, creating / fixing language packs, testing and documentation.
+
+If you like OpenDb tell your friends, if you don't like OpenDb, post a note to the Open Discussion forum explaining why!
+
+=== Documentation ===
+
+If you would like to contribute to the documentation on this site, including documentation of new features, tips / tricks, fixing existing doco, etc, send email to jason at pellcorp dot com to arrange a wiki account.
+
+=== Developers ===
+
+If you want to do some development fork the code on https://github.com/pellcorp/opendb and submit Pull requests.
+
+=== Code Repository (GITHUB) ===
+
+https://github.com/pellcorp/opendb is where you will find the source
+
+== Developer Documentation ==
+
+* [[Development_Software|Development Software]]
+* [[Coding_Standards|Coding Standards]]
+* [[Themes|Themes]]
+* [[Import_Plugins|Import Plugins]]
+* [[Export_Plugins|Export Plugins]]
+* [[Site_Plugins|Site Plugins]]
+* [[Language_Packs|Language Packs]]
+* [[Installer|Web Installer]]

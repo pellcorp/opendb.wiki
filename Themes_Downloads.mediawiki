@@ -1,0 +1,74 @@
+A theme consists of a theme.php (which provides the general layout) and one or more CSS and image files which customize the look and feel of the OpenDb interface.
+
+<table border=1>
+	<tr>
+		<th class="head">Theme</th>
+		<th class="head">Opendb Version</th>
+		<th class="head">Author</th>
+                <th class="head">Description</th>
+		<th class="head">Download</th>
+	</tr>
+
+
+<tr>
+          <td>[[Media:Gems.png|Screenshot Gems]]</td>
+          <td>1.0+<br>1.5+</td>
+          <td nowrap>SirJohn</td>
+          <td>"Just Colours" Theme. Actually 5 themes, each replacing the default light-blue colour with a complementary scheme.
+Colours included in the package are: Yellow, Green, Red and Purple (or: Amber, Emerald, Ruby and Amethyst - if you talk gems).
+
+File size sums up to 416KB</td>
+          <td>http://www.kbdb.de/downloads/just_colours.php</td>
+       </tr>
+	
+
+<tr>
+          <td>[[Image:Shadowland.jpg|center|thumb|120px|Shadlowland]]</td>
+          <td>1.5+</td>
+          <td nowrap>Shawn Dunn</td>
+          <td>Dark theme inspired by my Obsidian theme.</td>
+          <td>http://neverdunn.net/dvd/downloads/index.php
+
+See this theme in action at http://neverdunn.net/dvd
+
+Check out the forum topic on the development of this theme http://sourceforge.net/forum/forum.php?thread_id=1861015&forum_id=115845</td>
+       </tr>
+
+	<tr>
+          <td>BlackIce</td>
+          <td>1.5+</td>
+          <td>Jack-Frost</td>
+          <td></td>
+          <td>http://jack-frost.no-ip.info/themes/index.php</td>
+       </tr>
+
+       <tr>
+          <td>[[Image:Joomlike.jpg|center|thumb|120px|Joomlike]]</td>
+          <td>1.5+</td>
+          <td nowrap>Daniel Wong</td>
+          <td>Inspired by Joomla administration and using Shadowland's menus.</td>
+          <td>This theme adds a navigation bar with direct links that I found useful: 
+                <ul> <li>a check out icon if you have items to check out </li>
+                <li>four direct searches that list all DVDs, CDs, Books and Comics if the item type is installed in your site.</li></ul> Any comment? Just [mailto:dawoniel@users.sourceforge.net e-mail me.]<br>
+                 [[Media:Joomlike_v01-00.zip|Joomlike_v01-00.zip‎]]</td>
+       </tr>
+
+<tr>
+          <td>BlueSteel, Colourful, Tango</td>
+          <td>1.0</td>
+          <td>Jack-Frost</td>
+          <td></td>
+          <td>http://jack-frost.no-ip.info/themes/index.php</td>
+       </tr>
+
+</table>
+
+== Installation ==
+
+Themes need to be extracted into the $OPENDB_HOME directory, because they include the complete 'theme/$_OPENDB_THEME/' directory path.
+
+After a theme is installed, it can be activated with the 'Edit My Info' dialog in the sidebar.  Alternatively you can make your theme the default theme for the entire site (so that it even shows for login page, etc), via the Configuration System admin tool.
+
+== Create a new Theme? ==
+
+Go to [[Themes|Themes Howto]] page.

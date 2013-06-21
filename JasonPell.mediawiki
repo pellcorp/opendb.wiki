@@ -1,0 +1,5 @@
+== Who am I ==
+
+I am the project manager and primary developer of the opendb software.  I have been working on this project for 5 years.  I have enjoyed the challenge of trying to deliver a product that lots of people can find useful.  Sometimes its been a challenge to find the right balance.  
+
+Its also somewhat of a frustrating project for me, because I am not a UI developer, but I have to support a UI interface.  Because of this, I am currently cleaning up much of the hard coded layout code within version 1.0 so that anyone with a CSS stylesheet can control much of the layout of opendb themselves, thus relieving me of the responsibility and blame for the ugly look and feel :-)

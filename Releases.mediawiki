@@ -1,0 +1,21 @@
+= Stable Releases =
+
+== Stable Release (1.5.0.7) ==
+
+There is NO support for upgrading from releases prior to OpenDb 0.80.  You will need to temporarily install OpenDb 0.81 and/or 0.62 first.  
+
+http://prdownloads.sourceforge.net/opendb/OpenDb-1.5.0.7.zip
+
+= Git Snapshot =
+
+You can download a zip file from git for the latest code
+
+https://github.com/pellcorp/opendb/archive/master.zip
+
+= Found a Bug? =
+
+Report them in the issues https://github.com/pellcorp/opendb/issues
+
+= Release Archive =
+
+The [http://opendb.iamvegan.net/archives/ release archive] contains many of the old releases of opendb and MovieDb (OpenDb was initially called 'MovieDb' after forking from the DVDDbp)

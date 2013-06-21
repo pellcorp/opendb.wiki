@@ -1,0 +1,41 @@
+The following site plugins are included in the core release:
+
+* DVDEmpire.com
+* DVDFr.com
+* freedb2.org - CDDB Free Clone
+* HometheaterInfo.com - You need to load the  [http://hometheaterinfo.com/download/dvd_csv.zip CSV file] into the OpenDb database.
+* Iblist.com - Internet Book List
+* moby.com - Moby Games
+* Imdb.com
+* MichaelD.com.au
+* Amazon.com
+* Amazon.de
+* Amazon.fr
+* Amazon.co.uk
+* Amazon E-Commerce
+* eMusic
+* MangaUpdate
+* cmbkdbt (www.comicbookdb.com)
+* [[Media:MoviemeterSitePlugin.zip|Moviemeter.nl]] by [mailto:bastervrugt-at-gmail.com Bas ter Vrugt]
+
+=== Amazon E-Commerce Support ===
+
+A new site plugin has been introduced in OpenDb 1.0 which allows sites to connect up to the amazon e-commerce web service.  The site plugin can also under the covers replace existing amazon site classes.  This process only requires a few changes to an existing site plugin definition.
+
+http://sourceforge.net/tracker/index.php?func=detail&aid=1631656&group_id=37089&atid=418938
+
+Most of the changes required are in the Configuration and Attribute and Lookup Attribute mapping sections.
+
+The amazonecs.class.php is designed to allow configuration of the domain in the admin section, or else at runtime with a extra input field.  Although there is a bit of config overhead, its preferable to configure it in the admin section, so that the user is not required to work out what domain to use.
+
+TODO - Provide documentation on proper configuration of this plugin
+
+You need to apply for a Web Services Developer token, the following info might be helpful http://www.amazon.com/b?ie=UTF8&node=14120201
+
+=== VideoDB Engine Wrapper Site Plugin ===
+
+During the development of opendb 1.0, a proof of concept wrapper for videodb site plugins.  Its not probably going to be extremely useful with the current crop of plugins from videodb - especially as many of them already are provided by OpenDb, but some of you may find it useful.  You will need to download it from the patch below.  The videodb plugins are already included, because there is a small change required to each file before it can be used.
+
+http://sourceforge.net/tracker/index.php?func=detail&aid=1627197&group_id=37089&atid=418938
+
+Its currently unsupported, but post any issues to the patch topic

@@ -1,0 +1,208 @@
+The themes listed here are not compatible with the latest 1.0 beta release of opendb.
+
+== Theme Installation Instructions ==
+
+Themes need to be extracted into the OPENDB_HOME root directory, because they include the complete 'theme/$_OPENDB_THEME/' directory path. Then you can go ahead and change the $CONFIG_VARS['site.theme'] in include/config.php to the new one, or users can change their own theme in 'Edit My Info' page.
+
+
+[[Themes| Theme Creation Documentation ]]
+
+
+<table border=1 cellpadding=10>
+
+	<tr>
+
+		<th class="head">&nbsp;</th>
+
+		<th class="head">Theme</th>
+
+		<th class="head">Opendb Version</th>
+
+		<th class="head">Author</th><th class="head">Description</th>
+
+		<th class="head">Download</th>
+
+	</tr>
+
+	<tr>
+
+		<td><gallery>
+Image:naturals.gif</gallery>
+</td>
+
+		<td>Naturals 0.81</td>
+
+		<td align=center>0.81</td>
+
+		<td>[mailto:daedalus05-at-users.sourceforge.net Daedalus05]</td>
+
+		<td>High contrast, aesthetic theme based on natural earth tones, and built for
+maximized compatibility across browsers.</td>
+
+		<td>[[Media:naturals-081.zip|naturals-081.zip]]</td>
+
+	</tr>
+	
+	<tr>
+
+		<td><gallery>
+Image:atom.png
+</gallery>
+</td>
+
+		<td>Atom 0.81</td>
+
+		<td align=center>0.81</td>
+
+		<td>[mailto:houghi-at-users.sourceforge.net houghi]</td>
+
+		<td>Atom is based on the horizontal theme. Uses a fixed background to give the illusion of transparency.</td>
+
+		<td>[[Media:Atom-081.zip|atom-081.zip]]</td>
+
+	</tr>
+
+	<tr>
+
+		<td><gallery>
+Image:Obsidian.png
+</gallery></td>
+
+		<td>Obsidian 0.81</td>
+
+		<td align=center>0.81</td>
+
+		<td>[mailto:shawndunn-at-earthlink.net Shawn Dunn]</td>
+
+		<td>Obsidian...</td>
+
+		<td>[[Media:Obsidian-081.zip|obsidian-081.zip]]</td>
+
+	</tr>
+
+	
+
+	<tr>
+
+		<td><gallery>
+Image:fuse.jpg
+</gallery>
+</td>
+
+		<td>Fuse 0.81</td>
+
+		<td align=center>0.81</td>
+
+		<td>[mailto:Fuse314-at-users.sourceforge.net Gottfried Mayer]</td>
+
+		<td>Based on the Orange Cream theme.</td>
+
+		<td>[[Media:Fuse-081.zip|fuse-081.zip]]</td>
+
+	</tr>
+
+	
+
+	<tr>
+
+		<td><gallery>
+Image:Blues.jpg
+</gallery></td>
+
+		<td>Blues 0.81</td>
+
+		<td align=center>0.81</td>
+
+		<td>[mailto:shawn-at-oregondunns.com Shawn Dunn]</td>
+
+		<td>Based on the Orange Cream theme.</td>
+
+		<td>[[Media:Blues-081.zip|blues-081.zip]]</td>
+
+	</tr>
+
+	
+
+	<tr>
+
+		<td><gallery>
+Image:Default2.gif
+</gallery></td>
+
+		<td>Default2 0.81</td>
+
+		<td align=center>0.81</td>
+
+		<td>[mailto:explorer-at-pixelzone.ch Burkhalter&nbsp;Marcel]</td>
+
+		<td>Modified default theme for less different and smaller fonts and better color contrasts.</td>
+
+		<td>[[Media:Default2-081.zip|default2-081.zip]]</td>
+
+	</tr>
+
+	
+
+	<tr>
+
+		<td><gallery>
+Image:menu.gif
+</gallery></td>
+
+		<td>Menu 0.81</td>
+
+		<td align=center>0.81</td>
+
+		<td>[mailto:jasonpell-at-hotmail.com Jason&nbsp;Pell]</td>
+
+		<td>Default theme with a DHTML menu.  Pretty simplistic update, but it does illustrate theme possibilities. 
+
+		Uses the [http://pear.php.net/package-info.php?pacid=77 Pear:HTML_TreeMenu v1.1.4]library </td>
+
+		<td>[[Media:Menu-081.zip|menu-081.zip]]</td>
+
+	</tr>
+
+	
+
+	<tr>
+
+		<td><gallery>
+Image:orangecream.gif</gallery></td>
+
+		<td>OrangeCream 0.81</td>
+
+		<td align=center>0.81</td>
+
+		<td>[mailto:ryan-at-seattleone.com Ryan]</td>
+
+		<td>Based on the Default2 theme.  Then added image based right hand menu.
+
+		Images for menu are based on theme for Trillian, called "Sapphire 2".</td>
+
+		<td>[[Media:Orangecream-081.zip|orangecream-081.zip]]</td>
+
+	</tr>
+
+	
+
+	<tr>
+
+		<td><gallery>
+Image:Simpsons.jpg
+</gallery>
+</td>
+
+		<td>Simpsons 0.81</td>
+
+		<td align=center>0.81</td>
+
+		<td>[mailto:jasonpell-at-hotmail.com Jason&nbsp;Pell]</td>
+
+		<td>Simpsons theme</td>
+
+		<td>[[Media:Simpsons-081.zip|simpsons-081.zip]]</td>
+
+	</tr>
+
+	</table>

@@ -1,0 +1,76 @@
+The following is a list of previous wishlist donations.
+
+<table width=100% cellspacing=1 border=1>
+<tr>
+<th>Title</th>
+<th>Donated By</th>
+<th>Donator Comments</th>
+</tr>
+
+<tr>
+<td>POSEIDON (2006)</td>
+<td>Martin Wunderli</td>
+<td></td>
+</tr>
+
+
+<tr>
+<td>Cascading Style sheets: The definitive Guide, 2nd Edition</td>
+<td>Marcel Muller</td>
+<td></td>
+</tr>
+
+<tr>
+<td>12 Angry Men (1957)</td>
+<td>Paul Wesoja</td>
+<td>Jason Pell A thank you for writing the opendb program.  I have been using it for years and really appreciate it.</td>
+</tr>
+
+<tr>
+<td>Big Fish (2003)</td>
+<td>Justin Bousquet</td>
+<td>Thanks again for all your help with OpenDB!  You've developed a great tool that I'll be using for a long time.  Thanks again & enjoy your movie.</td>
+</tr>
+
+<tr>
+<td>Day After, The (1983)</td>
+<td>Czarek Olszewski</td>
+<td>Database you created is great :) It's worth supporting. You have been working on it for 3 years. Respect!</td>
+</tr>
+
+<tr>
+<td>English Patient (Miramax Collector's Edition), The (1996)</td>
+<td>Ralph Bearpark</td>
+<td>Thanks for OpenDb.  Excellent project.  Great support.  Keep up the good work. (And enjoy the film)</td>
+</tr>
+
+<tr>
+<td>Sleepers (1996)</td>
+<td>Max Amanshauser</td>
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td>Stand, The (1994)</td>
+<td>Max Amanshauser</td>
+<td>&nbsp;</td>
+</tr>
+
+<tr>
+<td>Star Trek - The Motion Picture (The Director's Edition) (1979)</td>
+<td>Stefan Ruissen</td>
+<td>Hi, Jason, the amazon wishlist button on the opendb page works!  The opendb software works great for my (cd and dvd) collection.  Thanks!</td>
+</tr>
+
+<tr>
+<td>Stargate SG-1 Season 7 Boxed Set</td>
+<td>Hugh Greene</td>
+<td>To jason "OpenDb" Pell, From Hugh "satisfied user" Greene :-) Thanks for a handy tool, keep up the good work!</td>
+</tr>
+
+<tr>
+<td>Total Recall (1990)</td>
+<td>John F Kennedy</td>
+<td>Thanks for all your work on opendb.  Its great... JFK</td>
+</tr>
+</table>

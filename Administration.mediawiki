@@ -1,0 +1,41 @@
+==The Admin Menu ==
+
+===User Listing===
+===Add New User ===
+===Change User===
+===Email Users===
+===Quick Checkout===
+===Import Items===
+===Export Items===
+
+===System Admin Tools===
+
+====Configuration====
+====Log File====
+====Backup Database====	
+
+====HTTP Cache Admin==== 
+Displays the HTTP Cache Admin page where you can delete all cache entries or delete all expired cache entries.
+
+====Item Cache Admin====
+Displays the Item Cache Admin page where you can update / refresh cover image cache.
+
+====Language Configuration====
+====Supported File Types====
+====Title Display Mask Configuration====
+====Item Listing Configuration====
+====System Status Types====
+====System Item Type Groups====
+====System Item Types====
+Add, delete or modify Item Types to integrates with OpenDB.
+
+====System Attribute Types====
+
+====System Address Types====
+
+====System Address Attribute Types====
+Edit or add an Address System Attribute Type.
+
+====Site Plugins====
+====Patch Facility====
+====Announcements====
