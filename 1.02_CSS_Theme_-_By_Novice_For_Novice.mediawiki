@@ -17,8 +17,7 @@ http://www.w3schools.com/css/default.asp
 
 1) All you need to do create your own theme is to copy the entire "default" theme directory and rename it to something else, such as "MYSITE".
  
-Details about Themes are also available on this wiki at:<BR> 
-http://opendb.iamvegan.net/wiki/index.php?title=Themes 
+Details about Themes are also available on this wiki at: [[Themes|Themes]]
  
 By copying the directory and renaming it you can keep a "default" theme that works, and copy fresh files over those .css files that you might fatally change. 
  
