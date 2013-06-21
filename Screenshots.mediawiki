@@ -5,7 +5,7 @@
 Videos Ordered<br>By Title
 </p>
 <p>
-<img src="DVD_Order_By_Director.jpg"> 
+[[images/DVD_Order_By_Director.jpg]]
 Video Order<br>By Director
 </p>
 
