@@ -1,3 +1,6 @@
+The wiki migration is a work in progress.
+I am aware that images don't currently work.
+
 ** [[Home|Home]]
 ** [[Downloads|Downloads]]
 ** [[Screenshots|Screen Shots]]
