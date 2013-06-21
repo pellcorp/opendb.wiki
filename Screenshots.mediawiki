@@ -6,23 +6,45 @@
 '''Video Order By Director'''
 [[images/DVD_Order_By_Director.jpg]]
 
+'''External link to associated trailer'''
+[[images/External_link_to_trailer.jpg]]
 
+'''Item Display With Cover Preview'''
+[[images/Item_Display_With_Cover_Preview.jpg]]
 
-Image:External_link_to_trailer.jpg|External link to associated trailer
-Image:Item_Display_With_Cover_Preview.jpg|Item Display With Cover Preview
-Image:Item_Input_-_Item_Add.jpg|Input New Item
-Image:Item_Input_-_Edit_Item.jpg|Input Edit Item
+'''Input New Item'''
+[[images/Item_Input_-_Item_Add.jpg]]
+
+'''Input Edit Item'''
+[[images/Item_Input_-_Edit_Item.jpg]]
 
 == System Admin Tools ==
 
 These are OpenDb 1.0 screenshots.
 
-Image:System_Site_Plugins.jpg|Site Plugins
-Image:System_Item_Listing_Configuration.jpg|Item Listings<br>Configuration
-Image:System_Configuration.jpg|Configuration
-Image:Logfile.jpg|Log File
-Image:Announcements.jpg|Announcements.jpg
-Image:System_Attribute_Types.jpg|System<br>Attribute Types
-Image:Add_System_Attribute_Type.jpg|Add System<br>Attribute Type
-Image:Edit_System_Attribute_Type.jpg|Edit System<br>Attribute Type
-Image:Edit_System_Attribute_Type_Lookups.jpg|Edit System<br>Attribute Type<br>Lookups
+'''Site Plugins'''
+[[images/System_Site_Plugins.jpg]]
+
+'''Item Listings Configuration'''
+[[images/System_Item_Listing_Configuration.jpg]]
+
+'''Configuration'''
+[[images/System_Configuration.jpg]]
+
+'''Log File'''
+[[images/Logfile.jpg]]
+
+'''Announcements.jpg'''
+[[images/Announcements.jpg]]
+
+'''System Attribute Types'''
+[[images/System_Attribute_Types.jpg]]
+
+'''Add System Attribute Type'''
+[[images/Add_System_Attribute_Type.jpg]]
+
+'''Edit System Attribute Type'''
+[[images/Edit_System_Attribute_Type.jpg]]
+
+'''Edit System Attribute Type Lookups'''
+[[images/Edit_System_Attribute_Type_Lookups.jpg]]
