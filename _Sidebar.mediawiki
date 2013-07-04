@@ -1,5 +1,5 @@
 The wiki migration is a work in progress.
-I am aware that images don't currently work.
+I am aware that some images don't currently work.
 
 ** [[Home|Home]]
 ** [[Downloads|Downloads]]
