@@ -1,34 +1,12 @@
-== Preferred Browsers ==
+= Supported Browsers =
 
-OpenDb is developed and tested with the following primary browsers:
-
-* Firefox 2.X
-* IE 6.0
-
-IE 6 is a pain of a browser and there are a few known CSS issues with IE 6 in latest 1.0, these will be worked around where possible.
-
-= What about IE7 =
-
-Unfortunately I currently do not have a Windows XP SP2 install available to run IE7 on.  IE 7 does sort of work via IEs4Linux, but there are a few issues with cookies.  If and when these issues are resolved I will be happy to test again on IE7.  The 1.0b9 release of OpenDb was tested fairly extensively with IE7.
-
-If someone desperately wants me to test IE7, they can send me a '''legal''' XP SP2 key that can be legally activated and is not in use by another PC - I will not run an illegal copy of XP under any circumstances.  I can get access to a Windows XP SP2 CD.
-
-= What about other browsers? =
-
-OpenDb is further tested with the following browsers and any layout issues are resolved (or worked around) where possible:
-
-* Konquerer 3.5.8
-* Opera 9.2.5 Linux
-* Safari 3.0.4 BETA (Windows version running on wine)
-* Firefox 1.5.X, 3.0B
-
-No other versions of these browsers will be tested or supported, unless specifically requested.  Fixes will be investigated and provided as long as these browsers can be installed on Ubuntu 7.10 linux - I have the latest version of Wine installed on this
-machine, which is how I test IE 6.0.
+* IE 7+
+* Firefox 3+
 
 == Unsupported Browsers ==
 
-*IE 4.X, 5.X
-*Firefox (below 1.5)
+*IE 4.X, 5.X, 6.x
+*Firefox (below 3)
 *Netscape 4.x
 
 == Other Browsers ==
@@ -38,5 +16,3 @@ All other browsers will be tested where possible, and bugs specific to browsers 
 == Admin Tools and IE ==
 
 The Administration section of the site is only ever tested to function correctly with Firefox.  
-
-In most cases it should function fine in IE, however if you experience issues running the Admin Tools with IE, you should try Firefox instead.  If you do not have firefox installed and are not able to install it due to security issues, it is suggested that you try [http://portableapps.com/apps/internet/firefox_portable Firefox Portable], this can be executed from a USB Stick and requires no installation.
