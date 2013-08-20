@@ -1,7 +1,5 @@
 User contributed Item Types are available to be added to your OpenDb instance. 
 
-'''WARNING:''' Because this website can be updated by anyone, you should be wary of installing user contributed item types into a production server without first trialling them on a test instance first.  Every attempt will be made to check all item types added to the site to ensure they are not malicious, but practice safety first.
-
 	<table border=1>
 
 	<tr>
