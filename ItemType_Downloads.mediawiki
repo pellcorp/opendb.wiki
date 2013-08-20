@@ -18,7 +18,7 @@ User contributed Item Types are available to be added to your OpenDb instance.
 <td align=center>1.5+</td>
 <td align=center>Daniel Wong</td>
 <td align=center>Item Type Comics</td>
-<td align=center>[[downloads/Comic_v01-00.zip]]</td>
+<td align=center><a href="downloads/Comic_v01-00.zip">Comic_v01-00.zip</a></td>
 <td align=center>7 Apr 2008</td>
 </tr>
 
