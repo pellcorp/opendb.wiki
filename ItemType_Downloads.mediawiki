@@ -13,22 +13,22 @@ User contributed Item Types are available to be added to your OpenDb instance.
 	</tr>
 
 <tr>
-<td align=center>[[Image:comic.gif|Comics]]</td>
+<td align=center>[[images/comic.gif]]</td>
 <td align=center>Comic</td>
 <td align=center>1.5+</td>
 <td align=center>Daniel Wong</td>
 <td align=center>Item Type Comics</td>
-<td align=center>[[Media:Comic_v01-00.zip|Comic_v01-00.zip]]</td>
+<td align=center>[[downloads/Comic_v01-00.zip]]</td>
 <td align=center>7 Apr 2008</td>
 </tr>
 
 <tr>
-<td align=center>[[Image:hddvd.gif]]</td>
+<td align=center>[[images/hddvd.gif]]</td>
 <td align=center>HD DVD</td>
 <td align=center>1.0.5</td>
 <td align=center>Jari Ketola</td>
 <td align=center>HD DVD</td>
-<td align=center>[[Media:Hddvd-1.0.5.zip|Hddvd-1.0.5.zip]]</td>
+<td align=center>[[downloads/Hddvd-1.0.5.zip]]</td>
 <td align=center>December 29, 2007</td>
 </tr>
 </table>
@@ -49,62 +49,62 @@ OPENDB 0.81 ITEM TYPE DEFINITIONS ARE NOT COMPATIBLE WITH OPENDB 1.X.  THE DEFIN
 	</tr>
 
 <tr>
-<td align=center>[[Image:COMIC.gif|Comics]]</td>
+<td align=center>[[images/COMIC.gif]]</td>
 <td align=center>COMIC</td>
 <td align=center>0.81</td>
 <td align=center>[mailto:bradley-at-stygianresearch-dot-com Bradley Leonard]</td>
 <td align=center>Item Type Comic Book</td>
-<td align=center>[[Media:Comic-081.zip|comic-081.zip]]</td>
+<td align=center>[[downloads/Comic-081.zip]]</td>
 <td align=center>20 Jul 2006</td>
 </tr>
 
 <tr>
-<td align=center>[[Image:rpg.gif|Role Playing Games]]</td>
+<td align=center>[[images/rpg.gif]]</td>
 <td align=center>RPG</td>
 <td align=center>0.81</td>
 <td align=center>[mailto:ciro-at-snipp-dot-org Vertigo]</td>
 <td align=center>Role Playing Games<br> manuals category</td>
-<td align=center>[[Media:Rpg-081p1.zip|rpg-081p1.zip]]</td>
+<td align=center>[[downloads/Rpg-081p1.zip]]</td>
 <td align=center>19 Apr 2006</td>
 </tr>
 
 <tr>
-<td align=center>[[Image:33rpm.gif|33's]]</td>
+<td align=center>[[images/33rpm.gif]]</td>
 <td align=center>33RPM</td>
 <td align=center>0.81</td>
 <td align=center>[mailto:auracent-at-bellatlantic-dot-net Luigi]</td>
 <td align=center>33RPM</td>
-<td align=center>[[Media:33rpm-081.zip|33rpm-081.zip]]</td>
+<td align=center>[[downloads/33rpm-081.zip]]</td>
 <td align=center>12 Sep 2005</td>
 </tr>
 
 <tr>
-<td align=center>[[Image:45rpm.gif|45's]]</td>
+<td align=center>[[images/45rpm.gif]]</td>
 <td align=center>45RPM</td>
 <td align=center>0.81</td>
 <td align=center>[mailto:auracent-at-bellatlantic-dot-net Luigi]</td>
 <td align=center>45RPM</td>
-<td align=center>[[Media:45rpm-081.zip|45rpm-081.zip]]</td>
+<td align=center>[[downloads/45rpm-081.zip|45rpm-081.zip]]</td>
 <td align=center>12 Sep 2005</td>
 </tr>
 
 <tr>
-<td align=center>[[Image:bootleg.gif|Arrg]]</td>
+<td align=center>[[images/bootleg.gif]]</td>
 <td align=center>BOOTLEG</td>
 <td align=center>0.81</td>
 <td align=center>[mailto:auracent-at-bellatlantic-dot-net Luigi]</td>
 <td align=center>Bootleg record</td>
-<td align=center>[[Media:Bootleg-081.zip|bootleg-081.zip]]</td>
+<td align=center>[[downloads/Bootleg-081.zip]]</td>
 <td align=center>12 Sep 2005</td>
 </tr>
 
 <tr>
-<td align=center>[[Image:cds.gif|CD's]]</td>
+<td align=center>[[images/cds.gif]]</td>
 <td align=center>CDS</td>
 <td align=center>0.81</td>
 <td align=center>[mailto:auracent-at-bellatlantic-dot-net Luigi]</td>
 <td align=center>CD Single</td>
-<td align=center>[[Media:Cds-081.zip|cds-081.zip]]</td>
+<td align=center>[[downloads/Cds-081.zip]]</td>
 <td align=center>12 Sep</td>
 </tr>
 
@@ -114,7 +114,7 @@ OPENDB 0.81 ITEM TYPE DEFINITIONS ARE NOT COMPATIBLE WITH OPENDB 1.X.  THE DEFIN
 <td align=center>0.81</td>
 <td align=center>[mailto:]</td>
 <td align=center>Blu Ray</td>
-<td align=center>[[Media:Bluray.zip|Bluray.zip]]</td>
+<td align=center>[[downloads/Bluray.zip]]</td>
 <td align=center>August 11, 2007</td>
 </tr>
 
