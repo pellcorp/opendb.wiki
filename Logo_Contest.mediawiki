@@ -45,7 +45,7 @@ I am new to PHP/MySQL solutions and was browsing sourceforge when I came across 
 
 Reading through the Wiki pages I say the need for a new logo and here is my contribution;
 
-[images/MistaLogoOpenDBnew1.jpg]]
+[[images/MistaLogoOpenDBnew1.jpg]]
 
 (original png is also uploaded)
 
@@ -92,7 +92,7 @@ Hi, you have a very good point, hopefully there will be some more user input abo
 
 Hi everyone! I've been using OpenDB for a while now and felt like i have to contribute to this project :-)
 
-[images/OMDb_Keiler83.png]]
+[[images/OMDb_Keiler83.png]]
 
 I think the OpenDB Logo should not change too much. Instead, it should show that its still the same in its functionality, but only newer (and better)
 
