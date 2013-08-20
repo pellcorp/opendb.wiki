@@ -18,8 +18,6 @@ It would be great if a browser favourite icon can be provided that is 16x16 pixe
 
 [[images/opendb_01.gif]]
 
-psd-file is available here: http://www.notes-links.de/temp/opendb/opendb-logo_michael_01.zip
-
 Michael, I like your logo quite a bit, but I still would like to see Dave's conceptual
 idea, expanded upon too, any one want to have a go?
 
