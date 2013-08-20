@@ -28,7 +28,7 @@ User contributed Item Types are available to be added to your OpenDb instance.
 <td align=center>1.0.5</td>
 <td align=center>Jari Ketola</td>
 <td align=center>HD DVD</td>
-<td align=center>[[downloads/Hddvd-1.0.5.zip]]</td>
+<td align=center>(downloads/Hddvd-1.0.5.zip)</td>
 <td align=center>December 29, 2007</td>
 </tr>
 </table>
