@@ -7,4 +7,4 @@ Oscar's declaration regarding the icons he used as part of the logo:
 The icons are part of the [http://tango.freedesktop.org/Tango_Desktop_Project Tango Desktop Project], that are Creative Commons licensed.
 
 ----
-You can checkout the other logos at the [[Logo_Contest|Logo Contest]] page.
+You can checkout the other logos at the [[Logo-Contest|Logo Contest]] page.
