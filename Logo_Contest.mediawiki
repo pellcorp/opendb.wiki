@@ -6,17 +6,17 @@ It would be great if a browser favourite icon can be provided that is 16x16 pixe
 
 == Original logo ==
 
-[[Image:Opendb.jpg|Original Logo by Jason Pell]]
+[[images/Opendb.jpg]]
 
 == New logos ==
 
 === Conceptual logo by Dave Parsons ===
 
-[[Image:opendb_logo.png|Conceptual logo by Dave Parsons]]
+[[images/opendb_logo.png]]
 
 === Michael Woehrer's suggestion No. 1 ===
 
-[[Image:opendb_01.gif|Michael Woehrer's suggestion #1]]
+[[images/opendb_01.gif]]
 
 psd-file is available here: http://www.notes-links.de/temp/opendb/opendb-logo_michael_01.zip
 
@@ -25,13 +25,11 @@ idea, expanded upon too, any one want to have a go?
 
 I agree: Michael, your blue CD logo looks good, but it stresses CD/DVD media only. I'd rather see a logo implemented which shows all kinds of possibilities. Dave's sketch looks promising. We just need a professionally-looking realization, from a volunteer artist probably.
 
---[[User:WikiSysop|WikiSysop]] 07:52, 22 Apr 2005 (CEST)
-
 === Ralphb Logo ===
 
 Something like this perhaps ... ?
 
-[[Image:omdb.jpg|ralphb's suggestion #1]]
+[[images/omdb.jpg]]
 
 [[User:Ralphb|Ralphb]] 23:24, 20 December 2006 (CET)
 
@@ -47,7 +45,7 @@ I am new to PHP/MySQL solutions and was browsing sourceforge when I came across 
 
 Reading through the Wiki pages I say the need for a new logo and here is my contribution;
 
-[[Image:MistaLogoOpenDBnew1.jpg|mista's openDBlogo - a more general concept]]
+[images/MistaLogoOpenDBnew1.jpg]]
 
 (original png is also uploaded)
 
@@ -94,7 +92,7 @@ Hi, you have a very good point, hopefully there will be some more user input abo
 
 Hi everyone! I've been using OpenDB for a while now and felt like i have to contribute to this project :-)
 
-[[Image:OMDb_Keiler83.png]]
+[images/OMDb_Keiler83.png]]
 
 I think the OpenDB Logo should not change too much. Instead, it should show that its still the same in its functionality, but only newer (and better)
 
@@ -115,7 +113,7 @@ Hi Jason,
 here is the original PSD file. I also sent you an email with the file in it, but I'm not sure if you got it cause I'm having some minor problems with my mailserver.
 Greetings, keiler83
 
-[[Image:omld_logo.psd]]
+[[images/omld_logo.psd]]
 
 --[[User:Keiler83|Keiler83]] 10:16, 12 April 2007 (CDT)
 
@@ -125,21 +123,21 @@ Greetings, keiler83
 I started using opendb a few days ago, and is awesome! so this is my contribution to this great project!.
 The icons are part of the [http://tango.freedesktop.org/Tango_Desktop_Project Tango Desktop Project], that are Creative Commons licensed.
 
-[[Image:openDB.png]]
+[[images/openDB.png]]
 
 '''Small Versions'''
 
 Wiki Logo Proposal 
 
-[[Image:opendb_wiki.png]]
+[[images/opendb_wiki.png]]
 
 72x72px 
 
-[[Image:opendb_72x72.png]]
+[[images/opendb_72x72.png]]
 
 31x31px 
 
-[[Image:opendb_31x31.png]]
+[[images/opendb_31x31.png]]
 
 ----
 
