@@ -27,6 +27,3 @@ The SQL script can only provide INSERT (no DELETE / UPDATE) statements for the f
 **Do not include statements for attributes delivered as part of OpenDb core 
 *s_attribute_type_lookup
 
----------------------
-
-[[Special:Upload| Upload your New Item Type]]
