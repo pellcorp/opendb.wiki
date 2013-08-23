@@ -3,6 +3,7 @@ I am aware that some images don't currently work.
 
 ** [[Home|Home]]
 ** [[Downloads|Downloads]]
+** [[OpenDb Android Client|OpenDb Android Client]]
 ** [[Screenshots|Screen Shots]]
 ** [[Documentation|Documentation]]
 ** [[Forums|Forums]]
