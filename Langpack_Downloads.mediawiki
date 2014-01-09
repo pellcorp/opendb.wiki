@@ -12,8 +12,8 @@
                 <td rowspan="4" align=center>German</td>
                 <td align=center>1.5.b5</td>
                 <td>&nbsp;</td>
-                <td>[mailto:sirjohn@rocketmail.com SirJohn]</td>
-	        <td>[[Media:German-1.5.b5-iso8859-1-standard.zip|German-1.5.b5-iso8859-1-standard.zip]]</td>
+                <td>[mailto:sirjohn@rocketmail.com]</td>
+	        <td>[http://www.ungesundes-halbwissen.de/opendb/German-1.5.b5-iso8859-1-standard.zip German-1.5.b5-iso8859-1-standard.zip]</td>
        </tr>
        
 </table>
