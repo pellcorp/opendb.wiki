@@ -18,7 +18,7 @@ A theme consists of a theme.php (which provides the general layout) and one or m
 Colours included in the package are: Yellow, Green, Red and Purple (or: Amber, Emerald, Ruby and Amethyst - if you talk gems).
 
 File size sums up to 416KB</td>
-          <td>http://www.kbdb.de/downloads/just_colours.php</td>
+          <td>[http://www.ungesundes-halbwissen.de/opendb/just_colours.zip just_colours.zip]</td>
        </tr>
 	
 
