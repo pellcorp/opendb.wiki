@@ -1,13 +1,8 @@
-=== Release 1.5.0.8RC2 ===
+=== Release 1.6.3-DEV ===
 
-<table><tr><td>
-The new beta release [http://opendb.iamvegan.net/demo1.5/ demo site]
+The latest code is deployed to the [http://opendb.iamvegan.net/demo1.5/ demo site]
 
 You can login using one of two sets of userids
 
 *test (Password: test)
 *test2 (Password: test)
-
-</td><td><gallery>Image:Demo1.5ff.png</gallery>
-<gallery>Image:Demo1.5safari.png</gallery>
-</td></tr></table>
