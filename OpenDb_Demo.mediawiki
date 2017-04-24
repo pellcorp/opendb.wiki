@@ -6,3 +6,5 @@ You can login using one of two sets of userids
 
 *test (Password: test)
 *test2 (Password: test)
+
+PLEASE NOTE THE DEMO SITE IS CURRENTLY BROKEN.  MY HOST WAS UPDATED TO PHP 7, AND CURRENTLY OPENDB DOES NOT SUPPORT PHP 7!!!
